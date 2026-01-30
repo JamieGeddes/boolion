@@ -11,19 +11,14 @@ The game walks users through basic logic gate concepts with visual guides, then 
 ## Technology Stack
 
 - **Frontend:** React with TypeScript (Vite)
-- **Backend:** Fastify API with TypeScript
 
 ## Development Commands
 
 ```bash
-npm run dev          # Run both client and server concurrently
-npm run dev:client   # Run React client only (port 5173)
-npm run dev:server   # Run Fastify server only (port 5174)
-npm run build        # Build both client and server
+npm run dev    # Run development server (port 5173)
+npm run build  # Build for production
 ```
 
 ## Project Structure
 
 - `client/` - React frontend (Vite)
-- `server/` - Fastify API backend
-- Client proxies `/api` requests to the server during development
