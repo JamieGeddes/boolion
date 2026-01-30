@@ -1,0 +1,46 @@
+.boolion {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.boolion--bubble-left {
+  flex-direction: row-reverse;
+}
+
+.boolion--bubble-top {
+  flex-direction: column-reverse;
+}
+
+.boolion--bubble-bottom {
+  flex-direction: column;
+}
+
+.boolion__character {
+  flex-shrink: 0;
+}
+
+.boolion-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Sizes */
+.boolion--small .boolion__character {
+  width: 60px;
+  height: 60px;
+}
+
+.boolion--medium .boolion__character {
+  width: 100px;
+  height: 100px;
+}
+
+.boolion--large .boolion__character {
+  width: 150px;
+  height: 150px;
+}
+
+.boolion__bubble {
+  flex-shrink: 1;
+}

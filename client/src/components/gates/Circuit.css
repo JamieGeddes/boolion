@@ -1,0 +1,59 @@
+.circuit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  background-color: var(--color-gray-lightest);
+  border-radius: 16px;
+  border: 2px dashed var(--color-gray-light);
+}
+
+.circuit__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.circuit__input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.circuit__input-row--single {
+  margin: 32px 0;
+}
+
+.circuit__gate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circuit__output {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 600px) {
+  .circuit {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .circuit__inputs {
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  .circuit__input-row {
+    flex-direction: column;
+  }
+
+  .circuit__output {
+    flex-direction: column;
+  }
+}

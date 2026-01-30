@@ -1,0 +1,30 @@
+.star-rating {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  display: inline-block;
+}
+
+.star--filled {
+  color: var(--color-yellow);
+  text-shadow: 0 2px 4px rgba(255, 193, 7, 0.4);
+}
+
+.star--empty {
+  color: var(--color-gray-light);
+}
+
+/* Sizes */
+.star-rating--small .star {
+  font-size: 20px;
+}
+
+.star-rating--medium .star {
+  font-size: 32px;
+}
+
+.star-rating--large .star {
+  font-size: 48px;
+}

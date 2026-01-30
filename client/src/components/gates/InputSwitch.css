@@ -1,0 +1,66 @@
+.input-switch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-switch-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-gray);
+}
+
+.input-switch {
+  position: relative;
+  width: 72px;
+  height: 40px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+}
+
+.input-switch--disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.input-switch__track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+
+.input-switch__thumb {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-switch__value {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  pointer-events: none;
+}
+
+.input-switch--on .input-switch__value {
+  right: auto;
+  left: 10px;
+}

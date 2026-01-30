@@ -1,0 +1,58 @@
+.output-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.output-indicator__bulb {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.output-indicator__bulb--on {
+  background: radial-gradient(circle, var(--color-teal) 0%, #1a8a80 100%);
+}
+
+.output-indicator__bulb--off {
+  background: radial-gradient(circle, var(--color-gray-light) 0%, #bdbdbd 100%);
+}
+
+.output-indicator__inner {
+  width: 60%;
+  height: 60%;
+  background: radial-gradient(circle, white 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.output-indicator__label {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Sizes */
+.output-indicator--small .output-indicator__bulb {
+  width: 40px;
+  height: 40px;
+}
+
+.output-indicator--medium .output-indicator__bulb {
+  width: 60px;
+  height: 60px;
+}
+
+.output-indicator--large .output-indicator__bulb {
+  width: 80px;
+  height: 80px;
+}
+
+.output-indicator--small .output-indicator__label {
+  font-size: 12px;
+}
+
+.output-indicator--large .output-indicator__label {
+  font-size: 20px;
+}

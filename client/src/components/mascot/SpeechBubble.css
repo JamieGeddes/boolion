@@ -1,0 +1,60 @@
+.speech-bubble {
+  position: relative;
+  max-width: 280px;
+}
+
+.speech-bubble__content {
+  background-color: white;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-gray-dark);
+}
+
+.speech-bubble__tail {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* Position: Right (bubble on right of mascot) */
+.speech-bubble--right .speech-bubble__tail {
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 12px solid white;
+}
+
+/* Position: Left */
+.speech-bubble--left .speech-bubble__tail {
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 12px solid white;
+}
+
+/* Position: Top */
+.speech-bubble--top .speech-bubble__tail {
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 12px solid white;
+}
+
+/* Position: Bottom */
+.speech-bubble--bottom .speech-bubble__tail {
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 12px solid white;
+}
